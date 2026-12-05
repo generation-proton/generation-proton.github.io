@@ -312,7 +312,7 @@ function buildConfigString(server, wgPrivKeyBase64) {
     let interfaceOptions = '';
 
     if (isAwg1) {
-        jc = '3'; jmin = '1'; jmax = '3';
+        jc = '16'; jmin = '1'; jmax = '3';
 
         if (document.getElementById('junk2')?.checked) {
             jc = '30'; jmin = '10'; jmax = '30';
@@ -1289,7 +1289,7 @@ function toggleClashSettings() {
 		const radio = document.getElementById('junk3');
 
 		radio.checked = true;
-		jcInput.value = 5
+		jcInput.value = 16
 		jminInput.value = 40
 		jmaxInput.value = 70
 
